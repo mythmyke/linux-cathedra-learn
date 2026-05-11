@@ -1,0 +1,77 @@
+LINUX CATHEDRA – SIMPLE PRACTICAL TASKS
+
+============================== TASKS ==============================
+
+TASK 1: Count how many LOGIN emails are in the file.
+
+Output: 5
+
+------------------------------------------------------------------------
+
+TASK 2: Show all sender email addresses.
+
+Output (example): security@secure-example.com alerts@demo-mail.com …
+
+------------------------------------------------------------------------
+
+TASK 3: Find all lines that contain the word “login”.
+
+Output: Lines containing “login”
+
+------------------------------------------------------------------------
+
+TASK 4: Show all phishing emails.
+
+Output: All phishing email blocks
+
+------------------------------------------------------------------------
+
+TASK 5: Extract all IP addresses from login emails.
+
+Output: 102.89.34.12 185.22.90.14 41.190.2.55 197.210.44.90 91.200.12.44
+
+------------------------------------------------------------------------
+
+TASK 6: List all departments in the attendance file.
+
+Output: IT Support Human Resources Cyber Security Software Development
+Technical Support Networking Data Analysis
+
+------------------------------------------------------------------------
+
+TASK 7: Find people who came after 08:30 AM.
+
+Output: List of names and times
+
+------------------------------------------------------------------------
+
+============================== SOLUTIONS ==============================
+
+TASK 1: grep “[LOGIN]” expanded_grep_training_emails.txt | wc -l
+
+------------------------------------------------------------------------
+
+TASK 2: grep “^From:” expanded_grep_training_emails.txt | cut -d’ ’ -f2
+
+------------------------------------------------------------------------
+
+TASK 3: grep -i “login” expanded_grep_training_emails.txt
+
+------------------------------------------------------------------------
+
+TASK 4: grep -A 3 “[PHISHING_SAMPLE]” expanded_grep_training_emails.txt
+
+------------------------------------------------------------------------
+
+TASK 5: grep “[LOGIN]” -A 2 expanded_grep_training_emails.txt | grep -Eo
+‘([0-9]{1,3}.){3}[0-9]{1,3}’
+
+------------------------------------------------------------------------
+
+TASK 6: grep “Department:” weekly_attendance_register.txt | cut -d’:’
+-f2 | sort | uniq
+
+------------------------------------------------------------------------
+
+TASK 7: grep “In Time:” weekly_attendance_register.txt | grep -E
+“08:3|09:”

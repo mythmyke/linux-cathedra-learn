@@ -1,0 +1,329 @@
+======================================================================
+                    EMPLOYEE ATTENDANCE REGISTER
+======================================================================
+
+
+#################### MONDAY ####################
+
+Name: Michael Johnson
+Department: IT Support
+Working Days: Monday - Friday
+Day: Monday
+In Time: 07:56 AM
+Out Time: 04:44 PM
+
+--------------------------------------------------------
+Name: Charles Okafor
+Department: Human Resources
+Working Days: Monday - Saturday
+Day: Monday
+In Time: 08:15 AM
+Out Time: 05:28 PM
+
+--------------------------------------------------------
+Name: Daniel Smith
+Department: Cyber Security
+Working Days: Monday - Friday
+Day: Monday
+In Time: 07:40 AM
+Out Time: 06:08 PM
+
+--------------------------------------------------------
+Name: Emmanuel Peters
+Department: Software Development
+Working Days: Monday - Friday
+Day: Monday
+In Time: 09:09 AM
+Out Time: 06:50 PM
+
+--------------------------------------------------------
+Name: David Brown
+Department: Technical Support
+Working Days: Monday - Saturday
+Day: Monday
+In Time: 07:49 AM
+Out Time: 04:49 PM
+
+--------------------------------------------------------
+
+
+#################### TUESDAY ####################
+
+Name: Michael Johnson
+Department: IT Support
+Working Days: Monday - Friday
+Day: Tuesday
+In Time: 08:01 AM
+Out Time: 04:39 PM
+
+--------------------------------------------------------
+Name: Charles Okafor
+Department: Human Resources
+Working Days: Monday - Saturday
+Day: Tuesday
+In Time: 08:04 AM
+Out Time: 05:14 PM
+
+--------------------------------------------------------
+Name: Daniel Smith
+Department: Cyber Security
+Working Days: Monday - Friday
+Day: Tuesday
+In Time: 07:24 AM
+Out Time: 06:14 PM
+
+--------------------------------------------------------
+Name: Blessing Okon
+Department: Networking
+Working Days: Tuesday - Saturday
+Day: Tuesday
+In Time: 08:10 AM
+Out Time: 05:13 PM
+
+--------------------------------------------------------
+Name: Emmanuel Peters
+Department: Software Development
+Working Days: Monday - Friday
+Day: Tuesday
+In Time: 09:12 AM
+Out Time: 06:41 PM
+
+--------------------------------------------------------
+Name: David Brown
+Department: Technical Support
+Working Days: Monday - Saturday
+Day: Tuesday
+In Time: 08:07 AM
+Out Time: 04:46 PM
+
+--------------------------------------------------------
+
+
+#################### WEDNESDAY ####################
+
+Name: Michael Johnson
+Department: IT Support
+Working Days: Monday - Friday
+Day: Wednesday
+In Time: 07:51 AM
+Out Time: 04:25 PM
+
+--------------------------------------------------------
+Name: Charles Okafor
+Department: Human Resources
+Working Days: Monday - Saturday
+Day: Wednesday
+In Time: 08:03 AM
+Out Time: 05:19 PM
+
+--------------------------------------------------------
+Name: Daniel Smith
+Department: Cyber Security
+Working Days: Monday - Friday
+Day: Wednesday
+In Time: 07:39 AM
+Out Time: 06:09 PM
+
+--------------------------------------------------------
+Name: Blessing Okon
+Department: Networking
+Working Days: Tuesday - Saturday
+Day: Wednesday
+In Time: 08:37 AM
+Out Time: 05:09 PM
+
+--------------------------------------------------------
+Name: Emmanuel Peters
+Department: Software Development
+Working Days: Monday - Friday
+Day: Wednesday
+In Time: 08:54 AM
+Out Time: 06:32 PM
+
+--------------------------------------------------------
+Name: David Brown
+Department: Technical Support
+Working Days: Monday - Saturday
+Day: Wednesday
+In Time: 08:09 AM
+Out Time: 04:56 PM
+
+--------------------------------------------------------
+Name: Victory James
+Department: Data Analysis
+Working Days: Wednesday - Sunday
+Day: Wednesday
+In Time: 08:37 AM
+Out Time: 05:57 PM
+
+--------------------------------------------------------
+
+
+#################### THURSDAY ####################
+
+Name: Michael Johnson
+Department: IT Support
+Working Days: Monday - Friday
+Day: Thursday
+In Time: 07:56 AM
+Out Time: 04:24 PM
+
+--------------------------------------------------------
+Name: Charles Okafor
+Department: Human Resources
+Working Days: Monday - Saturday
+Day: Thursday
+In Time: 08:01 AM
+Out Time: 05:26 PM
+
+--------------------------------------------------------
+Name: Daniel Smith
+Department: Cyber Security
+Working Days: Monday - Friday
+Day: Thursday
+In Time: 07:20 AM
+Out Time: 05:51 PM
+
+--------------------------------------------------------
+Name: Blessing Okon
+Department: Networking
+Working Days: Tuesday - Saturday
+Day: Thursday
+In Time: 08:13 AM
+Out Time: 05:09 PM
+
+--------------------------------------------------------
+Name: Emmanuel Peters
+Department: Software Development
+Working Days: Monday - Friday
+Day: Thursday
+In Time: 09:15 AM
+Out Time: 06:54 PM
+
+--------------------------------------------------------
+Name: David Brown
+Department: Technical Support
+Working Days: Monday - Saturday
+Day: Thursday
+In Time: 08:06 AM
+Out Time: 05:02 PM
+
+--------------------------------------------------------
+Name: Victory James
+Department: Data Analysis
+Working Days: Wednesday - Sunday
+Day: Thursday
+In Time: 08:27 AM
+Out Time: 05:32 PM
+
+--------------------------------------------------------
+
+
+#################### FRIDAY ####################
+
+Name: Michael Johnson
+Department: IT Support
+Working Days: Monday - Friday
+Day: Friday
+In Time: 07:56 AM
+Out Time: 04:37 PM
+
+--------------------------------------------------------
+Name: Charles Okafor
+Department: Human Resources
+Working Days: Monday - Saturday
+Day: Friday
+In Time: 08:11 AM
+Out Time: 05:18 PM
+
+--------------------------------------------------------
+Name: Daniel Smith
+Department: Cyber Security
+Working Days: Monday - Friday
+Day: Friday
+In Time: 07:22 AM
+Out Time: 06:06 PM
+
+--------------------------------------------------------
+Name: Blessing Okon
+Department: Networking
+Working Days: Tuesday - Saturday
+Day: Friday
+In Time: 08:16 AM
+Out Time: 05:13 PM
+
+--------------------------------------------------------
+Name: Emmanuel Peters
+Department: Software Development
+Working Days: Monday - Friday
+Day: Friday
+In Time: 08:50 AM
+Out Time: 06:32 PM
+
+--------------------------------------------------------
+Name: David Brown
+Department: Technical Support
+Working Days: Monday - Saturday
+Day: Friday
+In Time: 07:43 AM
+Out Time: 04:43 PM
+
+--------------------------------------------------------
+Name: Victory James
+Department: Data Analysis
+Working Days: Wednesday - Sunday
+Day: Friday
+In Time: 08:30 AM
+Out Time: 05:44 PM
+
+--------------------------------------------------------
+
+
+#################### SATURDAY ####################
+
+Name: Charles Okafor
+Department: Human Resources
+Working Days: Monday - Saturday
+Day: Saturday
+In Time: 08:22 AM
+Out Time: 05:23 PM
+
+--------------------------------------------------------
+Name: Blessing Okon
+Department: Networking
+Working Days: Tuesday - Saturday
+Day: Saturday
+In Time: 08:18 AM
+Out Time: 05:22 PM
+
+--------------------------------------------------------
+Name: David Brown
+Department: Technical Support
+Working Days: Monday - Saturday
+Day: Saturday
+In Time: 08:06 AM
+Out Time: 05:08 PM
+
+--------------------------------------------------------
+Name: Victory James
+Department: Data Analysis
+Working Days: Wednesday - Sunday
+Day: Saturday
+In Time: 08:41 AM
+Out Time: 05:53 PM
+
+--------------------------------------------------------
+
+
+#################### SUNDAY ####################
+
+Name: Victory James
+Department: Data Analysis
+Working Days: Wednesday - Sunday
+Day: Sunday
+In Time: 08:36 AM
+Out Time: 05:36 PM
+
+--------------------------------------------------------
+
+======================================================================

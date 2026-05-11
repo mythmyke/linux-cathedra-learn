@@ -1,0 +1,349 @@
+[LOGIN]
+From: security@secure-example.com
+Subject: New Login Detected
+Body: A login was detected from IP 102.89.34.12 in Lagos, Nigeria.
+
+[LOGIN]
+From: security@secure-example.com
+Subject: Suspicious Login Attempt
+Body: Failed login attempt from IP 185.22.90.14 in Moscow, Russia.
+
+[LOGIN]
+From: alerts@demo-mail.com
+Subject: Successful Login
+Body: Your account was accessed from IP 41.190.2.55 in Abuja, Nigeria.
+
+[LOGIN]
+From: alerts@demo-mail.com
+Subject: Browser Login Notification
+Body: Firefox login detected from IP 197.210.44.90 in Port Harcourt, Nigeria.
+
+[LOGIN]
+From: security@secure-example.com
+Subject: Multiple Login Attempts
+Body: Multiple login attempts from IP 91.200.12.44 in Berlin, Germany.
+
+[PAYMENT]
+From: billing@shop-example.com
+Subject: Payment Confirmation
+Body: Your payment of $25.00 has been confirmed.
+
+[PAYMENT]
+From: billing@shop-example.com
+Subject: Invoice Paid
+Body: Invoice #2231 has been paid successfully.
+
+[PAYMENT]
+From: service@utility-demo.com
+Subject: Electricity Payment
+Body: Your electricity bill payment was successful.
+
+[PAYMENT]
+From: support@music-demo.com
+Subject: Subscription Payment
+Body: Your monthly music subscription has been renewed.
+
+[PAYMENT]
+From: tickets@travel-demo.com
+Subject: Flight Payment Received
+Body: Payment for your flight booking was received.
+
+[DEBIT]
+From: bank-alert@demo-bank.com
+Subject: Debit Alert
+Body: Your account was debited with NGN 5,000.
+
+[DEBIT]
+From: bank-alert@demo-bank.com
+Subject: POS Debit Transaction
+Body: NGN 13,400 spent at supermarket terminal.
+
+[DEBIT]
+From: finance@wallet-demo.com
+Subject: Wallet Debit
+Body: Your mobile wallet was charged NGN 2,000.
+
+[DEBIT]
+From: bank-alert@demo-bank.com
+Subject: ATM Withdrawal
+Body: Cash withdrawal of NGN 20,000 successful.
+
+[DEBIT]
+From: payment@online-demo.com
+Subject: Card Purchase
+Body: Debit card used for online shopping.
+
+[CREDIT]
+From: bank-alert@demo-bank.com
+Subject: Credit Alert
+Body: Your account received NGN 40,000.
+
+[CREDIT]
+From: payroll@office-demo.com
+Subject: Salary Payment
+Body: Salary payment has been credited.
+
+[CREDIT]
+From: transfer@wallet-demo.com
+Subject: Wallet Funding
+Body: Wallet credited with NGN 10,500.
+
+[CREDIT]
+From: support@refund-demo.com
+Subject: Refund Successful
+Body: Your refund has been processed.
+
+[CREDIT]
+From: donation@charity-demo.com
+Subject: Donation Received
+Body: Your account received a donation payment.
+
+[URGENT]
+From: admin@company-demo.com
+Subject: URGENT Server Issue
+Body: Main office server is down.
+
+[URGENT]
+From: support@hosting-demo.com
+Subject: Immediate Password Change
+Body: Change your password immediately.
+
+[URGENT]
+From: hr@office-demo.com
+Subject: Urgent Staff Meeting
+Body: Meeting scheduled for 8AM tomorrow.
+
+[URGENT]
+From: school@academy-demo.com
+Subject: Urgent Fee Reminder
+Body: School fees deadline ends today.
+
+[URGENT]
+From: family@example-family.com
+Subject: Emergency Call
+Body: Please call home immediately.
+
+[WORK]
+From: manager@office-demo.com
+Subject: Daily Work Report
+Body: Submit your report before closing time.
+
+[WORK]
+From: coworker@office-demo.com
+Subject: Team Update
+Body: Team meeting moved to 2PM.
+
+[WORK]
+From: project@office-demo.com
+Subject: Project Deadline
+Body: Final project submission is Friday.
+
+[WORK]
+From: support@office-demo.com
+Subject: VPN Access
+Body: VPN maintenance starts tonight.
+
+[WORK]
+From: admin@office-demo.com
+Subject: Office Attendance
+Body: Attendance records have been updated.
+
+[HOME]
+From: landlord@housing-demo.com
+Subject: Rent Reminder
+Body: Rent is due next week.
+
+[HOME]
+From: neighbor@community-demo.com
+Subject: Community Meeting
+Body: Residents meeting starts at 6PM.
+
+[HOME]
+From: utility@water-demo.com
+Subject: Water Supply Notice
+Body: Water supply interruption tomorrow.
+
+[HOME]
+From: repair@housing-demo.com
+Subject: Maintenance Visit
+Body: Technician will arrive by noon.
+
+[HOME]
+From: security@estate-demo.com
+Subject: Estate Gate Notice
+Body: New security rules apply from Monday.
+
+[SCHOOL]
+From: teacher@school-demo.com
+Subject: Homework Reminder
+Body: Submit mathematics assignment.
+
+[SCHOOL]
+From: principal@school-demo.com
+Subject: PTA Meeting
+Body: Parents meeting scheduled Friday.
+
+[SCHOOL]
+From: exam@school-demo.com
+Subject: Exam Timetable
+Body: Final exams begin next week.
+
+[SCHOOL]
+From: library@school-demo.com
+Subject: Library Due Date
+Body: Return borrowed books tomorrow.
+
+[SCHOOL]
+From: sports@school-demo.com
+Subject: Sports Competition
+Body: Football practice begins Saturday.
+
+[WIFE]
+From: wife@example-family.com
+Subject: Grocery Reminder
+Body: Buy bread and milk.
+
+[WIFE]
+From: wife@example-family.com
+Subject: Dinner Plans
+Body: Dinner will be ready by 8PM.
+
+[WIFE]
+From: wife@example-family.com
+Subject: Family Outing
+Body: We are visiting the park tomorrow.
+
+[WIFE]
+From: wife@example-family.com
+Subject: School Pickup
+Body: Pick up the kids by 3PM.
+
+[WIFE]
+From: wife@example-family.com
+Subject: Weekend Shopping
+Body: Let's go shopping this weekend.
+
+[SON]
+From: son@example-family.com
+Subject: Football Match
+Body: My football game starts at 4PM.
+
+[SON]
+From: son@example-family.com
+Subject: School Project
+Body: I need help with my science project.
+
+[SON]
+From: son@example-family.com
+Subject: Birthday Request
+Body: Can I invite my friends over?
+
+[SON]
+From: son@example-family.com
+Subject: Exam Results
+Body: I passed my English exam.
+
+[SON]
+From: son@example-family.com
+Subject: New Bicycle
+Body: Dad, can we repair my bicycle?
+
+[MOM]
+From: mom@example-family.com
+Subject: Weekend Visit
+Body: Visit grandma this Sunday.
+
+[MOM]
+From: mom@example-family.com
+Subject: Food Reminder
+Body: Eat before leaving the house.
+
+[MOM]
+From: mom@example-family.com
+Subject: Family Prayer
+Body: Family prayer starts by 7PM.
+
+[MOM]
+From: mom@example-family.com
+Subject: Market Day
+Body: I am going to the market tomorrow.
+
+[MOM]
+From: mom@example-family.com
+Subject: Call Me Back
+Body: Please return my missed call.
+
+[DAD]
+From: dad@example-family.com
+Subject: Car Maintenance
+Body: Service the car engine tomorrow.
+
+[DAD]
+From: dad@example-family.com
+Subject: Electricity Bill
+Body: Pay the electricity bill today.
+
+[DAD]
+From: dad@example-family.com
+Subject: Bank Visit
+Body: Meet me at the bank by noon.
+
+[DAD]
+From: dad@example-family.com
+Subject: Travel Update
+Body: I arrived safely in Abuja.
+
+[DAD]
+From: dad@example-family.com
+Subject: House Repair
+Body: The plumber fixed the kitchen pipe.
+
+[COUSIN]
+From: cousin@example-family.com
+Subject: Wedding Invite
+Body: My wedding is next month.
+
+[COUSIN]
+From: cousin@example-family.com
+Subject: Holiday Trip
+Body: Let's travel during the holidays.
+
+[COUSIN]
+From: cousin@example-family.com
+Subject: Birthday Party
+Body: Don't miss my birthday party.
+
+[COUSIN]
+From: cousin@example-family.com
+Subject: Graduation Ceremony
+Body: My graduation is on Friday.
+
+[COUSIN]
+From: cousin@example-family.com
+Subject: Family Reunion
+Body: Reunion holds this December.
+
+[PHISHING_SAMPLE]
+From: support@fake-bank-secure.com
+Subject: Verify Your Account
+Body: Click the link to confirm your password immediately.
+
+[PHISHING_SAMPLE]
+From: login@secure-reset-alert.net
+Subject: Password Expiring
+Body: Login now to prevent account suspension.
+
+[PHISHING_SAMPLE]
+From: crypto@free-airdrop.net
+Subject: Claim Free Bitcoin
+Body: Send wallet details to claim reward.
+
+[PHISHING_SAMPLE]
+From: payroll@salary-check.net
+Subject: Salary Error
+Body: Verify payroll password to receive payment.
+
+[PHISHING_SAMPLE]
+From: streaming@subscription-check.net
+Subject: Subscription Expired
+Body: Re-enter card details immediately.

@@ -1,0 +1,145 @@
+# Common Special Characters in Linux Terminal
+
+These symbols are used a lot in Linux commands, scripting, networking, and cybersecurity work.
+
+| Symbol | Name | What it does |
+|---|---|---|
+| `|` | Pipe | Sends output of one command into another |
+| `>` | Redirect output | Saves output into a file |
+| `>>` | Append redirect | Adds output to end of a file |
+| `<` | Input redirect | Takes input from a file |
+| `*` | Wildcard | Matches many characters/files |
+| `?` | Single-character wildcard | Matches one character |
+| `&` | Run in background | Runs command without blocking terminal |
+| `&&` | AND operator | Run second command only if first succeeds |
+| `;` | Command separator | Run multiple commands one after another |
+| `||` | OR operator | Run second command if first fails |
+| `$` | Variable symbol | Access variables |
+| `()` | Parentheses | Group commands/subshell |
+| `{}` | Braces | Expansion/grouping |
+| `[]` | Brackets | Character matching/tests |
+| `#` | Comment | Ignored text in scripts |
+| `!` | History/negation | Recall commands or negate |
+| `~` | Home directory | Shortcut to user home |
+| `/` | Directory separator | Separates folders |
+| `\` | Escape character | Prevents special meaning |
+| `.` | Current directory | Refers to current location |
+| `..` | Parent directory | Go one folder back |
+| `:` | Colon | Built-in null command/separator |
+| `' '` | Single quotes | Literal text, no expansion |
+| `" "` | Double quotes | Allows variable expansion |
+| `` ` ` `` | Backticks | Old command substitution |
+| `$()` | Command substitution | Runs command inside command |
+| `^` | Caret | Start of line/pattern in regex |
+| `%` | Percent | Job control / variables |
+| `=` | Assignment | Set variable values |
+
+# Most Important Ones Explained
+
+## | Pipe
+
+cat file.txt | grep "admin"
+
+Sends output from cat into grep.
+
+Think of it like:
+“Take this result and pass it to the next command.”
+
+## > Redirect Output
+
+ls > files.txt
+
+Saves output into files.txt.
+
+Overwrites the file.
+
+## >> Append Output
+
+echo "hello" >> notes.txt
+
+Adds text without deleting old content.
+
+## && AND Operator
+
+mkdir test && cd test
+
+Meaning:
+- create folder
+- ONLY move into it if creation succeeds
+
+## ; Command Separator
+
+pwd ; whoami ; date
+
+Runs commands one after another no matter what happens.
+
+## || OR Operator
+
+ping google.com || echo "No internet"
+
+If ping fails, print message.
+
+## * Wildcard
+
+ls *.txt
+
+Matches all .txt files.
+
+## $ Variables
+
+echo $HOME
+
+Shows your home directory.
+
+name="john"
+echo $name
+
+Output:
+john
+
+## ~ Home Directory
+
+cd ~
+
+Takes you to:
+/home/username
+
+## . and ..
+
+./script.sh
+
+Runs script from current folder.
+
+cd ..
+
+Moves one folder back.
+
+## # Comments
+
+# this is a comment
+
+Ignored by Bash.
+
+## Quotes
+
+Single quotes:
+echo '$HOME'
+
+Output:
+$HOME
+
+Double quotes:
+echo "$HOME"
+
+Output:
+/home/user
+
+# Common Cybersecurity Usage
+
+cat auth.log | grep "failed"
+
+nmap 192.168.1.1 > scan.txt
+
+wireshark &
+
+whois example.com && nslookup example.com

@@ -1,0 +1,144 @@
+LINUX CATHEDRA – PRACTICAL LAB TASKS
+
+============================== TASKS (STUDENT SECTION)
+==============================
+
+TASK 1: Count the number of each email category: LOGIN, PAYMENT, DEBIT,
+CREDIT, URGENT, PHISHING_SAMPLE
+
+Expected Output: LOGIN: 5 PAYMENT: 5 DEBIT: 5 CREDIT: 5 URGENT: 5
+PHISHING_SAMPLE: 5
+
+------------------------------------------------------------------------
+
+TASK 2: Extract all sender email addresses.
+
+Expected Output (sample): security@secure-example.com
+alerts@demo-mail.com billing@shop-example.com …
+
+------------------------------------------------------------------------
+
+TASK 3: Search for suspicious keywords: urgent, password, verify, login
+
+Expected Output: Lines containing those keywords from the email logs.
+
+------------------------------------------------------------------------
+
+TASK 4: Extract all phishing emails.
+
+Expected Output: All PHISHING_SAMPLE blocks (full email entries).
+
+------------------------------------------------------------------------
+
+TASK 5: Extract all IP addresses from LOGIN emails.
+
+Expected Output: 102.89.34.12 185.22.90.14 41.190.2.55 197.210.44.90
+91.200.12.44
+
+------------------------------------------------------------------------
+
+TASK 6: Extract all DEBIT and CREDIT emails into a new file.
+
+Expected Output: finance_logs.txt containing all DEBIT and CREDIT
+entries.
+
+------------------------------------------------------------------------
+
+TASK 7: Count unique email senders.
+
+Expected Output: Total unique sender count (number).
+
+------------------------------------------------------------------------
+
+TASK 8: List all departments from attendance logs.
+
+Expected Output: Cyber Security Data Analysis Human Resources IT Support
+Networking Software Development Technical Support
+
+------------------------------------------------------------------------
+
+TASK 9: Find employees who came after 08:30 AM.
+
+Expected Output: Names and times of late employees.
+
+------------------------------------------------------------------------
+
+TASK 10: Extract all records for Daniel Smith.
+
+Expected Output: All entries containing Daniel Smith and his attendance
+records.
+
+------------------------------------------------------------------------
+
+TASK 11: Find most frequent employee.
+
+Expected Output: Employee name with highest count.
+
+------------------------------------------------------------------------
+
+TASK 12: Analysis Questions: 1. Most frequent email category 2. Compare
+LOGIN vs PAYMENT counts 3. Identify foreign IPs 4. Most consistent
+employee
+
+Expected Output: Short written answers based on findings.
+
+============================== SOLUTIONS (INSTRUCTOR SECTION)
+==============================
+
+TASK 1: grep “[LOGIN]” expanded_grep_training_emails.txt | wc -l grep
+“[PAYMENT]” expanded_grep_training_emails.txt | wc -l grep “[DEBIT]”
+expanded_grep_training_emails.txt | wc -l grep “[CREDIT]”
+expanded_grep_training_emails.txt | wc -l grep “[URGENT]”
+expanded_grep_training_emails.txt | wc -l grep “[PHISHING_SAMPLE]”
+expanded_grep_training_emails.txt | wc -l
+
+------------------------------------------------------------------------
+
+TASK 2: grep “^From:” expanded_grep_training_emails.txt | cut -d’ ’ -f2
+
+------------------------------------------------------------------------
+
+TASK 3: grep -Ei “urgent|password|verify|login”
+expanded_grep_training_emails.txt
+
+------------------------------------------------------------------------
+
+TASK 4: grep -A 3 “[PHISHING_SAMPLE]” expanded_grep_training_emails.txt
+
+------------------------------------------------------------------------
+
+TASK 5: grep “[LOGIN]” -A 2 expanded_grep_training_emails.txt | grep -Eo
+‘([0-9]{1,3}.){3}[0-9]{1,3}’
+
+------------------------------------------------------------------------
+
+TASK 6: grep -E “[DEBIT]|[CREDIT]” -A 3
+expanded_grep_training_emails.txt > finance_logs.txt
+
+------------------------------------------------------------------------
+
+TASK 7: grep “^From:” expanded_grep_training_emails.txt | cut -d’ ’ -f2
+| sort | uniq | wc -l
+
+------------------------------------------------------------------------
+
+TASK 8: grep “Department:” weekly_attendance_register.txt | cut -d’:’
+-f2 | sort | uniq
+
+------------------------------------------------------------------------
+
+TASK 9: grep “In Time:” weekly_attendance_register.txt | grep -E
+“08:3|09:”
+
+------------------------------------------------------------------------
+
+TASK 10: grep -A 5 “Daniel Smith” weekly_attendance_register.txt
+
+------------------------------------------------------------------------
+
+TASK 11: grep “Name:” weekly_attendance_register.txt | cut -d’:’ -f2 |
+sort | uniq -c | sort -nr
+
+------------------------------------------------------------------------
+
+TASK 12: Manual analysis based on extracted data.

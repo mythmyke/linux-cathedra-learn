@@ -1,0 +1,123 @@
+﻿LINUX CATHEDRA – INTERACTIVE LAB (GUIDED)
+
+============================== INSTRUCTIONS
+============================== Follow each step. Do NOT jump ahead.
+Think before you run each command.
+
+============================== SECTION 1: EMAIL LOGS
+==============================
+
+STEP 1: Look at the file.
+
+Command: cat expanded_grep_training_emails.txt
+
+Question: What do you notice about how the emails are grouped?
+
+Expected Answer:
+
+------------------------------------------------------------------------
+
+STEP 2: Find LOGIN emails.
+
+Command: grep “[LOGIN]” expanded_grep_training_emails.txt
+
+Question: How many LOGIN emails are there?
+
+Answer: 
+
+------------------------------------------------------------------------
+
+STEP 3: Find sender addresses.
+
+Command: grep “^From:” expanded_grep_training_emails.txt
+
+Question: What pattern do all sender lines follow?
+
+Answer: 
+
+------------------------------------------------------------------------
+
+STEP 4: Search for suspicious words.
+
+Command: grep -i “login” expanded_grep_training_emails.txt
+
+Question: Why is this useful?
+
+Answer: 
+
+------------------------------------------------------------------------
+
+STEP 5: Extract IP addresses.
+
+Command: grep “[LOGIN]” -A 2 expanded_grep_training_emails.txt | grep
+-Eo ‘([0-9]{1,3}.){3}[0-9]{1,3}’
+
+Question: What are these numbers?
+
+Answer: 
+
+------------------------------------------------------------------------
+
+STEP 6: Find phishing emails.
+
+Command: grep -A 3 “[PHISHING_SAMPLE]” expanded_grep_training_emails.txt
+
+Question: What makes them suspicious?
+
+Answer: 
+
+============================== SECTION 2: ATTENDANCE LOGS
+==============================
+
+STEP 7: View attendance file.
+
+Command: cat weekly_attendance_register.txt
+
+Question: What fields are repeated?
+
+Answer: 
+
+------------------------------------------------------------------------
+
+STEP 8: List departments.
+
+Command: grep “Department:” weekly_attendance_register.txt
+
+Question: Why is this useful?
+
+Answer: 
+
+------------------------------------------------------------------------
+
+STEP 9: Find late arrivals.
+
+Command: grep “In Time:” weekly_attendance_register.txt | grep -E
+“08:3|09:”
+
+Question: What does this show?
+
+Answer: 
+
+------------------------------------------------------------------------
+
+STEP 10: Track one employee.
+
+Command: grep -A 5 “Daniel Smith” weekly_attendance_register.txt
+
+Question: What can you learn?
+
+Answer:
+
+============================== FINAL CHALLENGE
+==============================
+
+TASK: 1. Extract all LOGIN IPs 2. Extract all phishing emails
+
+Commands: grep “[LOGIN]” -A 2 expanded_grep_training_emails.txt | grep
+-Eo ‘([0-9]{1,3}.){3}[0-9]{1,3}’
+
+grep -A 3 “[PHISHING_SAMPLE]” expanded_grep_training_emails.txt
+
+Final Question: What is the difference between data and intelligence?
+
+Answer:
